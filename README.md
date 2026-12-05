@@ -18,7 +18,7 @@
 
 ## 🎯 About Me
 
-I'm an IAM Engineer with 4+ years of experience in **identity governance (IGA)**, **cloud access management** and **automation** across Microsoft Entra ID, Okta, Saviynt and SailPoint. I'm currently running an independent IAM practice and building my identity portfolio in the open.
+I'm an IAM Engineer with 4+ years of experience in **identity governance (IGA)**, **cloud access management** and **automation** across Microsoft Entra ID, Okta and Saviynt. I'm currently running an independent IAM practice and building my identity portfolio in the open.
 
 My current focus is **Non-Human Identity (NHI) governance** and **AI agent access**: making sure service accounts, workload identities, API keys and AI agents hold only the access they actually need.
 
