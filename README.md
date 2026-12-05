@@ -22,7 +22,7 @@ I'm an IAM Engineer with 4+ years of experience in **identity governance (IGA)**
 
 My current focus is **Non-Human Identity (NHI) governance** and **AI agent access**: making sure service accounts, workload identities, API keys and AI agents hold only the access they actually need.
 
-📍 United Kingdom · 🔎 Open to IAM Engineer, Consultant and Specialist roles (UK / Europe, on-site, hybrid or remote)
+📍 India · 🔎 Open to IAM Engineer, Consultant and Specialist roles (UK / Europe, on-site, hybrid or remote)
 
 ---
 
