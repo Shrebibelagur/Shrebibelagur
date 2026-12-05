@@ -68,13 +68,13 @@ pip install agent-permission-linter
 
 ## 🛠️ Tech Stack
 
-**Identity & Governance:** Microsoft Entra ID · Okta/Auth0 · Saviynt · SailPoint · CyberArk · Active Directory · PIM · Conditional Access · Access Reviews
+**Identity & Governance:** Microsoft Entra ID · Okta/Auth0 · Saviynt · CyberArk · Active Directory · PIM · Conditional Access · Access Reviews
 
 **Protocols:** SAML 2.0 · OIDC · OAuth 2.0 (PKCE) · SCIM
 
 **Access Control:** RBAC · Segregation of Duties · Toxic Combinations · Zero Trust · Non-Human & Workload Identities
 
-**Automation:** PowerShell 7 · Microsoft Graph API · Python · Terraform
+**Automation:** PowerShell 7 · Microsoft Graph API · Python
 
 **Compliance:** NIST · ISO 27001 · GDPR · DORA · PCI-DSS
 
