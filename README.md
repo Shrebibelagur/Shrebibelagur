@@ -58,14 +58,11 @@ pip install agent-permission-linter
 
 ## 🎖️ Certifications & Training
 
-| Name | Issuer | Year |
-|---|---|---|
-| Microsoft Azure Fundamentals (AZ-900) | Microsoft | |
-| Non-Human Identity Fundamentals | Cyera Identity (Oasis) | 2026 |
-| SailPoint Identity Security Leader | SailPoint | |
-| SailPoint IdentityIQ Introduction | SailPoint | 2026 |
-| Saviynt Identity Security (AI age) | Saviynt | |
-| Claude 101 & Claude Code | Anthropic | 2026 |
+- **Microsoft:** Azure Fundamentals (AZ-900)
+- **SailPoint:** Identity Security Leader · IdentityIQ Introduction
+- **Saviynt:** Identity Security (AI age)
+- **Cyera Identity (Oasis):** Non-Human Identity Fundamentals
+- **Anthropic:** Claude 101 · Claude Code
 
 ---
 
