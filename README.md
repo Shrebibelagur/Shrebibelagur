@@ -64,12 +64,14 @@ pip install agent-permission-linter
 - **Cyera Identity (Oasis):** Non-Human Identity Fundamentals
 - **Anthropic:** Claude 101 · Claude Code
 
+---
+
 ### 🏅 Microsoft Learn badges
 - [Automate identity lifecycle using Lifecycle Workflows](https://learn.microsoft.com/api/achievements/share/en-us/37812179/QGBW8K4E?sharingId=8590E88EBE9FCD09)
 - [Implement and configure Privileged Identity Management (PIM)](https://learn.microsoft.com/api/achievements/share/en-us/37812179/FPA6RYQX?sharingId=8590E88EBE9FCD09)
 - [Implement Privileged Access Manegement (PAM)](https://learn.microsoft.com/api/achievements/share/en-us/37812179/HVFKT338?sharingId=8590E88EBE9FCD09)
 
----
+---  
 
 ## 🛠️ Tech Stack
 
